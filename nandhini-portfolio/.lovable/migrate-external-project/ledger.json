@@ -1,0 +1,93 @@
+[
+  {
+    "capability": "code",
+    "source": "Vite + React 18 single-page portfolio (src/App.jsx, src/styles.css)",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "assets: resume PDF",
+    "source": "public/Nandhini-Thangavel-Resume.pdf",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "metadata and fonts",
+    "source": "index.html (title, description, theme-color, Google Fonts DM Sans + Space Grotesk)",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "schema",
+    "source": "none detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "records",
+    "source": "none detected (content is hard-coded in the page)",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "auth identities",
+    "source": "none detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "authorization",
+    "source": "none detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "none detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "external providers",
+    "source": "Google Fonts only; mailto, LinkedIn and GitHub are plain links",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "public endpoints, callbacks, webhooks, schedules",
+    "source": "none detected",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "secrets",
+    "source": "no environment variables",
+    "outcome": "not_applicable",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "cutover",
+    "source": "README describes a Vercel deploy",
+    "outcome": "user_action",
+    "status": "pending",
+    "next_action": "Publish in Lovable and point any existing domain here when ready"
+  },
+  {
+    "capability": "verification",
+    "source": "-",
+    "outcome": "verify",
+    "status": "verified",
+    "next_action": null
+  }
+]
